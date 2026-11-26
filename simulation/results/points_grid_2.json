@@ -1,0 +1,92 @@
+[
+ {
+  "name": "grid_l0.0001_p0.6_s1300",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.6,
+  "fa_per_km2": 0.0001,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 1300.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.0002_p0.6_s150",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.6,
+  "fa_per_km2": 0.0002,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 150.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.0002_p0.9_s400",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.9,
+  "fa_per_km2": 0.0002,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 400.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.0005_p0.75_s1300",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.75,
+  "fa_per_km2": 0.0005,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 1300.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.001_p0.75_s150",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.75,
+  "fa_per_km2": 0.001,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 150.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.002_p0.6_s400",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.6,
+  "fa_per_km2": 0.002,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 400.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.002_p0.9_s1300",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.9,
+  "fa_per_km2": 0.002,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 1300.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.005_p0.9_s150",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.9,
+  "fa_per_km2": 0.005,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 150.0,
+  "dup_rate": 0.03
+ },
+ {
+  "name": "grid_l0.01_p0.75_s400",
+  "model": "grid",
+  "conf": 0.0,
+  "pd": 0.75,
+  "fa_per_km2": 0.01,
+  "sigma_range_m": 22.0,
+  "sigma_az_m": 400.0,
+  "dup_rate": 0.03
+ }
+]

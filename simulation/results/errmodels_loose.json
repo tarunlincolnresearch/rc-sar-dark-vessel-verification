@@ -1,0 +1,22 @@
+{
+ "error_models": {
+  "rfdetr_final": {
+   "pd": 0.887,
+   "fa_per_km2": 0.00063,
+   "sigma_range_m": 18.5,
+   "sigma_az_m": 297.3
+  },
+  "yolo11m_final": {
+   "pd": 0.873,
+   "fa_per_km2": 0.00071,
+   "sigma_range_m": 18.8,
+   "sigma_az_m": 374.3
+  },
+  "yolo11s_final": {
+   "pd": 0.867,
+   "fa_per_km2": 0.00065,
+   "sigma_range_m": 18.3,
+   "sigma_az_m": 372.5
+  }
+ }
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "model": "cfar_own",
+  "conf": 0.475,
+  "AP50": 0.015814210994566712,
+  "pd": 0.829564077351688,
+  "fa_per_km2": 0.0044933545650905765,
+  "sigma_range_m": 41.14088421052637,
+  "sigma_az_m": 1337.887938324685,
+  "dup_rate": 0.24693796918214145,
+  "name": "cfar_own"
+ },
+ {
+  "model": "cfar_with_rfdetr_localisation",
+  "conf": 0.475,
+  "AP50": 0.015814210994566712,
+  "pd": 0.829564077351688,
+  "fa_per_km2": 0.0044933545650905765,
+  "sigma_range_m": 21.7,
+  "sigma_az_m": 365.9,
+  "dup_rate": 0.24693796918214145,
+  "name": "cfar_with_rfdetr_localisation"
+ },
+ {
+  "model": "cfar_with_rfdetr_false_alarms",
+  "conf": 0.475,
+  "AP50": 0.015814210994566712,
+  "pd": 0.829564077351688,
+  "fa_per_km2": 0.00069,
+  "sigma_range_m": 41.14088421052637,
+  "sigma_az_m": 1337.887938324685,
+  "dup_rate": 0.24693796918214145,
+  "name": "cfar_with_rfdetr_false_alarms"
+ },
+ {
+  "model": "cfar_with_both",
+  "conf": 0.475,
+  "AP50": 0.015814210994566712,
+  "pd": 0.829564077351688,
+  "fa_per_km2": 0.00069,
+  "sigma_range_m": 21.7,
+  "sigma_az_m": 365.9,
+  "dup_rate": 0.24693796918214145,
+  "name": "cfar_with_both"
+ }
+]

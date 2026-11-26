@@ -1,0 +1,9 @@
+revisit,outcome,n_points,AP50,-log lambda,precision,P_d,F1
+15,dark AP offline,150,-0.09,0.98,0.96,-0.94,-0.56
+15,dark AP online,150,-0.09,0.98,0.96,-0.93,-0.56
+15,found 1 h online,150,0.06,0.23,0.2,-0.17,0.23
+15,tracking IDF1,150,0.25,-0.6,-0.57,0.65,0.98
+30,dark AP offline,150,-0.11,0.98,0.96,-0.94,-0.58
+30,dark AP online,150,-0.11,0.98,0.96,-0.94,-0.58
+30,found 1 h online,150,0.02,0.7,0.69,-0.66,-0.28
+30,tracking IDF1,150,0.26,-0.61,-0.58,0.66,0.98

@@ -1,0 +1,17 @@
+revisit,measure,F1opt,strict,dual
+15,dark found (12 h),0.675 ±0.046,0.746 ±0.058,0.742 ±0.054
+15,found within 1 h,0.495 ±0.043,0.595 ±0.072,0.570 ±0.055
+15,median latency (min),77.750 ±27.441,48.000 ±20.000,52.500 ±16.195
+15,tracking IDF1,0.793 ±0.005,0.496 ±0.005,0.793 ±0.005
+15,dual vs F1-opt: found 1 h,,,"+0.075 (7/10 seeds, p=0.016)"
+15,dual vs F1-opt: latency (lower),,,"+25.250 (9/10 seeds, p=0.0098)"
+15,dual vs strict: IDF1,,,"+0.297 (10/10 seeds, p=0.002)"
+15,dual vs strict: found 1 h,,,"-0.025 (3/10 seeds, p=0.29)"
+30,dark found (12 h),0.559 ±0.053,0.656 ±0.066,0.657 ±0.063
+30,found within 1 h,0.287 ±0.055,0.469 ±0.071,0.429 ±0.047
+30,median latency (min),172.000 ±32.134,109.000 ±37.657,98.500 ±19.449
+30,tracking IDF1,0.746 ±0.006,0.484 ±0.004,0.746 ±0.006
+30,dual vs F1-opt: found 1 h,,,"+0.143 (10/10 seeds, p=0.002)"
+30,dual vs F1-opt: latency (lower),,,"+73.500 (10/10 seeds, p=0.002)"
+30,dual vs strict: IDF1,,,"+0.262 (10/10 seeds, p=0.002)"
+30,dual vs strict: found 1 h,,,"-0.040 (5/10 seeds, p=0.26)"

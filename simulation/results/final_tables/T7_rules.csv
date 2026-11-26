@@ -1,0 +1,85 @@
+scenario,revisit,mode,snapshot,temporal,EMTV,IPDA,selected,best_other,diff,seeds_better,p
+reference,15,offline,0.207,0.351,0.405,0.451,0.472,IPDA,0.021,10/10,3.4e-06
+reference,15,online,0.207,0.363,0.396,0.451,0.45,IPDA,-0.001,4/10,0.41
+reference,30,offline,0.207,0.195,0.329,0.301,0.348,EMTV,0.019,10/10,5.3e-06
+reference,30,online,0.207,0.222,0.327,0.301,0.339,EMTV,0.012,10/10,3.7e-06
+small ships more often dark,15,offline,0.166,0.3,0.321,0.372,0.387,IPDA,0.014,9/10,0.00058
+small ships more often dark,15,online,0.166,0.31,0.312,0.372,0.368,IPDA,-0.005,2/10,0.029
+small ships more often dark,30,offline,0.17,0.176,0.276,0.267,0.301,EMTV,0.025,10/10,2.9e-06
+small ships more often dark,30,online,0.17,0.198,0.278,0.267,0.293,EMTV,0.015,10/10,9e-06
+AIS off mid-day,15,offline,0.106,0.165,0.321,0.369,0.388,IPDA,0.019,10/10,0.0025
+AIS off mid-day,15,online,0.106,0.15,0.304,0.369,0.36,IPDA,-0.009,3/10,0.062
+AIS off mid-day,30,offline,0.104,0.09,0.226,0.194,0.236,EMTV,0.01,9/10,0.012
+AIS off mid-day,30,online,0.104,0.087,0.22,0.194,0.226,EMTV,0.007,9/10,0.00095
+cooperative outages,15,offline,0.204,0.359,0.39,0.428,0.438,IPDA,0.01,9/10,0.018
+cooperative outages,15,online,0.204,0.376,0.379,0.428,0.423,IPDA,-0.005,2/10,0.032
+cooperative outages,30,offline,0.207,0.193,0.306,0.282,0.326,EMTV,0.02,10/10,7.7e-05
+cooperative outages,30,online,0.207,0.224,0.307,0.282,0.318,EMTV,0.011,10/10,7.9e-05
+irregular revisits,15,offline,0.206,0.347,0.43,0.441,0.47,IPDA,0.029,10/10,2.1e-05
+irregular revisits,15,online,0.206,0.361,0.409,0.441,0.443,IPDA,0.002,6/10,0.39
+irregular revisits,30,offline,0.208,0.227,0.345,0.322,0.37,EMTV,0.026,10/10,0.00052
+irregular revisits,30,online,0.208,0.269,0.333,0.322,0.348,EMTV,0.015,9/10,0.0011
+2% dark,15,offline,0.043,0.189,0.223,0.266,0.271,IPDA,0.004,6/10,0.43
+2% dark,15,online,0.043,0.175,0.21,0.266,0.248,IPDA,-0.018,0/10,0.012
+2% dark,30,offline,0.043,0.099,0.161,0.152,0.163,EMTV,0.002,8/10,0.34
+2% dark,30,online,0.043,0.092,0.157,0.152,0.158,EMTV,0.001,8/10,0.2
+5% dark,15,offline,0.113,0.249,0.302,0.345,0.368,IPDA,0.023,8/10,0.0033
+5% dark,15,online,0.113,0.257,0.291,0.345,0.335,IPDA,-0.01,1/10,0.0065
+5% dark,30,offline,0.113,0.089,0.22,0.192,0.232,EMTV,0.012,9/10,0.0029
+5% dark,30,online,0.113,0.109,0.215,0.192,0.221,EMTV,0.006,8/10,0.014
+20% dark,15,offline,0.33,0.45,0.512,0.568,0.588,IPDA,0.02,10/10,3.9e-06
+20% dark,15,online,0.33,0.461,0.503,0.568,0.572,IPDA,0.004,8/10,0.068
+20% dark,30,offline,0.337,0.314,0.473,0.457,0.505,EMTV,0.032,10/10,3.1e-07
+20% dark,30,online,0.337,0.344,0.479,0.457,0.497,EMTV,0.019,10/10,2.8e-06
+all combined,15,offline,0.087,0.137,0.264,0.272,0.29,IPDA,0.018,9/10,0.0021
+all combined,15,online,0.087,0.136,0.246,0.272,0.273,IPDA,0.001,6/10,0.81
+all combined,30,offline,0.092,0.098,0.214,0.197,0.231,EMTV,0.017,9/10,0.0034
+all combined,30,online,0.092,0.1,0.201,0.197,0.214,EMTV,0.014,10/10,0.0012
+"Oresund 01, uniform",15,offline,0.337,0.316,0.223,0.43,0.443,IPDA,0.013,10/10,5.4e-05
+"Oresund 01, uniform",15,online,0.337,0.34,0.265,0.43,0.433,IPDA,0.003,8/10,0.13
+"Oresund 01, uniform",30,offline,0.32,0.223,0.387,0.378,0.39,EMTV,0.003,10/10,0.00028
+"Oresund 01, uniform",30,online,0.32,0.272,0.388,0.378,0.389,EMTV,0.001,10/10,0.0026
+"Oresund 01, size-dependent",15,offline,0.337,0.293,0.226,0.444,0.46,IPDA,0.016,10/10,0.00017
+"Oresund 01, size-dependent",15,online,0.337,0.324,0.27,0.444,0.451,IPDA,0.007,9/10,0.0034
+"Oresund 01, size-dependent",30,offline,0.324,0.211,0.392,0.385,0.395,EMTV,0.003,10/10,0.0005
+"Oresund 01, size-dependent",30,online,0.324,0.265,0.393,0.385,0.394,EMTV,0.001,10/10,0.0065
+"Oresund 01, all combined",15,offline,0.208,0.153,0.183,0.276,0.286,IPDA,0.01,8/10,0.016
+"Oresund 01, all combined",15,online,0.208,0.151,0.192,0.276,0.277,IPDA,0.001,5/10,0.79
+"Oresund 01, all combined",30,offline,0.206,0.124,0.207,0.256,0.277,IPDA,0.021,9/10,0.0075
+"Oresund 01, all combined",30,online,0.206,0.131,0.215,0.256,0.266,IPDA,0.01,7/10,0.056
+"Oresund 12, uniform",15,offline,0.336,0.268,0.187,0.437,0.449,IPDA,0.012,9/10,0.00043
+"Oresund 12, uniform",15,online,0.336,0.319,0.257,0.437,0.442,IPDA,0.005,8/10,0.037
+"Oresund 12, uniform",30,offline,0.336,0.216,0.402,0.392,0.404,EMTV,0.002,10/10,0.00053
+"Oresund 12, uniform",30,online,0.336,0.274,0.403,0.392,0.403,EMTV,0.001,8/10,0.029
+"Oresund 12, size-dependent",15,offline,0.343,0.273,0.193,0.432,0.448,IPDA,0.016,10/10,0.00036
+"Oresund 12, size-dependent",15,online,0.343,0.314,0.259,0.432,0.439,IPDA,0.007,9/10,0.01
+"Oresund 12, size-dependent",30,offline,0.335,0.197,0.396,0.394,0.398,EMTV,0.002,10/10,8.7e-06
+"Oresund 12, size-dependent",30,online,0.335,0.263,0.397,0.394,0.398,EMTV,0.001,10/10,0.00017
+"Oresund 12, all combined",15,offline,0.207,0.149,0.179,0.284,0.295,IPDA,0.011,9/10,0.016
+"Oresund 12, all combined",15,online,0.207,0.143,0.191,0.284,0.287,IPDA,0.003,7/10,0.46
+"Oresund 12, all combined",30,offline,0.211,0.128,0.217,0.268,0.294,IPDA,0.026,10/10,0.0021
+"Oresund 12, all combined",30,online,0.211,0.134,0.226,0.268,0.282,IPDA,0.014,8/10,0.023
+"North Sea 01, uniform",15,offline,0.084,0.503,0.539,0.597,0.638,IPDA,0.041,10/10,6.2e-05
+"North Sea 01, uniform",15,online,0.084,0.448,0.512,0.597,0.564,IPDA,-0.033,0/10,0.00089
+"North Sea 01, uniform",30,offline,0.087,0.146,0.34,0.307,0.416,EMTV,0.076,10/10,8.8e-06
+"North Sea 01, uniform",30,online,0.087,0.167,0.306,0.307,0.352,IPDA,0.044,10/10,0.0024
+"North Sea 01, size-dependent",15,offline,0.081,0.488,0.547,0.569,0.601,IPDA,0.032,9/10,0.0047
+"North Sea 01, size-dependent",15,online,0.081,0.421,0.514,0.569,0.529,IPDA,-0.04,0/10,0.0015
+"North Sea 01, size-dependent",30,offline,0.083,0.134,0.299,0.264,0.363,EMTV,0.065,10/10,5.2e-06
+"North Sea 01, size-dependent",30,online,0.083,0.147,0.268,0.264,0.303,EMTV,0.035,9/10,0.00028
+"North Sea 01, all combined",15,offline,0.044,0.173,0.476,0.409,0.473,EMTV,-0.003,3/10,0.79
+"North Sea 01, all combined",15,online,0.044,0.193,0.398,0.409,0.41,IPDA,0.001,6/10,0.87
+"North Sea 01, all combined",30,offline,0.046,0.072,0.34,0.266,0.357,EMTV,0.017,7/10,0.045
+"North Sea 01, all combined",30,online,0.046,0.084,0.274,0.266,0.299,EMTV,0.024,8/10,0.08
+"North Sea 12, uniform",15,offline,0.074,0.346,0.35,0.555,0.597,IPDA,0.041,9/10,0.00022
+"North Sea 12, uniform",15,online,0.074,0.353,0.326,0.555,0.541,IPDA,-0.015,4/10,0.21
+"North Sea 12, uniform",30,offline,0.076,0.089,0.173,0.307,0.383,IPDA,0.076,10/10,4.7e-06
+"North Sea 12, uniform",30,online,0.076,0.114,0.186,0.307,0.335,IPDA,0.028,10/10,5.5e-05
+"North Sea 12, size-dependent",15,offline,0.074,0.361,0.384,0.557,0.614,IPDA,0.057,10/10,8.5e-07
+"North Sea 12, size-dependent",15,online,0.074,0.34,0.352,0.557,0.547,IPDA,-0.01,4/10,0.26
+"North Sea 12, size-dependent",30,offline,0.077,0.111,0.212,0.339,0.423,IPDA,0.084,10/10,7.9e-07
+"North Sea 12, size-dependent",30,online,0.077,0.126,0.219,0.339,0.371,IPDA,0.032,10/10,0.00021
+"North Sea 12, all combined",15,offline,0.041,0.102,0.31,0.354,0.394,IPDA,0.04,9/10,0.0035
+"North Sea 12, all combined",15,online,0.041,0.092,0.262,0.354,0.359,IPDA,0.005,6/10,0.57
+"North Sea 12, all combined",30,offline,0.044,0.056,0.261,0.301,0.366,IPDA,0.065,10/10,4.7e-05
+"North Sea 12, all combined",30,online,0.044,0.056,0.222,0.301,0.308,IPDA,0.007,4/10,0.58

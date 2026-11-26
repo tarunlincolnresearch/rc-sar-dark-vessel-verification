@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.pt
+*.pth
+*.tgz
+*.tar.gz
+data/
+ais_data/
+runs/
+weights/
